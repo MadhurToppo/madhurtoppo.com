@@ -7,6 +7,27 @@ theme = 'hugo-PaperMod'
   # Main sections for home page and navigation
   mainSections = ["posts"]
 
+  # Other settings
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  disableSpecial1stPost = false
+  disableScrollToTop = false
+  comments = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = false
+  tocopen = false
+
+  # Fix navigation issues
+  env = "production"
+  defaultTheme = "auto"
+
   # Profile mode configuration
   [params.profileMode]
     enabled = true
@@ -51,27 +72,6 @@ theme = 'hugo-PaperMod'
     threshold = 0.4
     minMatchCharLength = 0
     keys = ["title", "permalink", "summary", "content"]
-
-  # Other settings
-  ShowReadingTime = true
-  ShowShareButtons = true
-  ShowPostNavLinks = true
-  ShowBreadCrumbs = true
-  ShowCodeCopyButtons = true
-  ShowWordCount = true
-  ShowRssButtonInSectionTermList = true
-  UseHugoToc = true
-  disableSpecial1stPost = false
-  disableScrollToTop = false
-  comments = false
-  hidemeta = false
-  hideSummary = false
-  showtoc = false
-  tocopen = false
-
-  # Fix navigation issues
-  env = "production"
-  defaultTheme = "auto"
 
 # Menu configuration
 [menu]
